@@ -18,7 +18,10 @@ export const CONTENT_FILE = path.join(DATA_DIR, 'content.json');
 
 const SUPABASE_URL = process.env.SUPABASE_URL || process.env.VITE_SUPABASE_URL || '';
 const SUPABASE_KEY =
-  process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_ANON_KEY || '';
+  process.env.SUPABASE_SECRET_KEY ||
+  process.env.SUPABASE_SERVICE_ROLE_KEY ||
+  process.env.SUPABASE_ANON_KEY ||
+  '';
 const SUPABASE_BUCKET = process.env.SUPABASE_STORAGE_BUCKET || 'space11-media';
 
 const SEED_CONTENT = {
